@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boss Rush Roulette</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div>
+        <label class="amount-of-bosses-label">Amount of Bosses:</label>
+        <input id="AmountOfBosses" type="number" min="1" max="20" step="1" value="1" style="width: 32px; margin-left: 8px">
+    </div>
+    <div id="boss-menu-container"></div>
+    <div class="bottom-container">
+        <button id="RollButton" class="roll-button">Roll</button>
+    </div>
+    <div class="right-container">
+        <button id="probabilities-button" class="probabilities-button">Probabilities</button>
+    </div>
+    <div id="probabilities-menu" class="right-container probabilities-panel" hidden>
+        <label class="amount-of-bosses-label">Probabilities:</label>
+        <div id="probabilities-list" class="probabilities-list"></div>
+    </div>
+    <div class="left-bottom-container">
+        <button id="HardModeButton" class="hardmode-button">Hard Mode</button>
+    </div>
+</body>
+</html>
